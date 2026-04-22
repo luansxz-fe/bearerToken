@@ -1,0 +1,2 @@
+"# sistemaEscola" 
+"# bearerToken" 
